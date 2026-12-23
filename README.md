@@ -1,67 +1,44 @@
-<div align="center">
-
 ## 你好，我是望舒 👋
 
-后端开发者 / Go & Python / AI 应用探索
+后端开发者，主要写 Go 和 Python，关注 LLM 应用与 Agent 工程化。
 
-<img alt="typing intro" src="https://readme-typing-svg.demolab.com?duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=420&lines=%E5%90%8E%E7%AB%AF%E5%B7%A5%E7%A8%8B;Go+%2F+Python+%2F+MySQL;LLM+%E5%BA%94%E7%94%A8+%2F+AI+Agent" />
+📝 [博客](https://blog.phlin.cn) · [RSS](https://blog.phlin.cn/rss2.xml)
 
-</div>
+### 项目
 
----
+| 项目 | 简介 | 技术 |
+| --- | --- | --- |
+| [go-agent](https://github.com/Penryn/go-agent) | 长期参与 QQ 群聊的虚拟群友 | Go · PostgreSQL / pgvector · OneBot |
+| [qq-quote-generator](https://github.com/Penryn/qq-quote-generator) | [zhullyb/qq-quote-generator](https://github.com/zhullyb/qq-quote-generator) 的 Go 重写版 | Go · Gin · Chromium |
+| [eino-llm](https://github.com/Penryn/eino-llm) | 技术面试智能答疑，支持联网搜索与流式输出 | Go · Eino |
+| [OrgContrib](https://github.com/Penryn/OrgContrib) | GitHub 组织贡献看板与年度报告 | TypeScript · PostgreSQL · Redis |
+| [feishu-bot](https://github.com/Penryn/feishu-bot) | 把 GitHub 仓库事件推送到飞书群 | JavaScript · Cloudflare Workers |
 
-**关于我**
+### 参与贡献
 
-专注后端工程与 AI 应用开发，擅长 Go、Python、分布式系统与数据库优化。持续探索 LLM 应用、Agent 工程化，热爱通过技术博客分享实践经验。
+在精弘网络（[@zjutjh](https://github.com/zjutjh)）参与后端开发：
 
-📝 博客：[blog.phlin.cn](https://blog.phlin.cn)
+- [WeJH-Go](https://github.com/zjutjh/WeJH-Go)：微精弘后端服务
+- [QA-System](https://github.com/zjutjh/QA-System)：问卷系统后端
+- [mygo](https://github.com/zjutjh/mygo)：Go 框架组件包
 
----
+### 技术栈
 
-**技术栈**
-
-<div align="center"><b>语言与框架</b></div>
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat" alt="Go" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat" alt="Python" />
   <img src="https://img.shields.io/badge/Gin-00ADD8?logo=go&logoColor=white&style=flat" alt="Gin" />
   <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat" alt="FastAPI" />
-</p>
-
-<div align="center"><b>数据与中间件</b></div>
-<p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat" alt="Redis" />
   <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white&style=flat" alt="Kafka" />
   <img src="https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white&style=flat" alt="Elasticsearch" />
-</p>
-
-<div align="center"><b>工程与运维</b></div>
-<p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat" alt="GitHub Actions" />
 </p>
 
----
-
-**数据统计**
-
-<div align="center">
-  <img width="480" src="./github-metrics.svg" alt="GitHub metrics" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Penryn/Penryn/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Penryn/Penryn/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Penryn/Penryn/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-**博客文章**
+### 最近文章
 
 <!-- BLOG-POST-LIST:START -->
 - [AI Agent 研发工作流的设计与实现](https://blog.phlin.cn/2026/08/09/ai-agent-workflow/)
@@ -72,7 +49,3 @@
 <!-- BLOG-POST-LIST:END -->
 
 👉 [更多文章](https://blog.phlin.cn)
-
-
-<!-- footer spacing -->
-<br/>
