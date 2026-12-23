@@ -1,26 +1,44 @@
 ## 你好，我是望舒 👋
 
-后端开发者，主要写 Go 和 Python，关注 LLM 应用与 Agent 工程化。
+开源贡献者，主要用 Go 和 Python 写后端，关注 LLM 应用与 Agent 工程化。
 
 📝 [博客](https://blog.phlin.cn) · [RSS](https://blog.phlin.cn/rss2.xml)
 
-### 项目
-
-| 项目 | 简介 | 技术 |
-| --- | --- | --- |
-| [go-agent](https://github.com/Penryn/go-agent) | 长期参与 QQ 群聊的虚拟群友 | Go · PostgreSQL / pgvector · OneBot |
-| [qq-quote-generator](https://github.com/Penryn/qq-quote-generator) | [zhullyb/qq-quote-generator](https://github.com/zhullyb/qq-quote-generator) 的 Go 重写版 | Go · Gin · Chromium |
-| [eino-llm](https://github.com/Penryn/eino-llm) | 技术面试智能答疑，支持联网搜索与流式输出 | Go · Eino |
-| [OrgContrib](https://github.com/Penryn/OrgContrib) | GitHub 组织贡献看板与年度报告 | TypeScript · PostgreSQL · Redis |
-| [feishu-bot](https://github.com/Penryn/feishu-bot) | 把 GitHub 仓库事件推送到飞书群 | JavaScript · Cloudflare Workers |
-
-### 参与贡献
+### 开源贡献
 
 在精弘网络（[@zjutjh](https://github.com/zjutjh)）参与后端开发：
 
-- [WeJH-Go](https://github.com/zjutjh/WeJH-Go)：微精弘后端服务
-- [QA-System](https://github.com/zjutjh/QA-System)：问卷系统后端
-- [mygo](https://github.com/zjutjh/mygo)：Go 框架组件包
+| 仓库 | 简介 | 已合并 PR |
+| --- | --- | :---: |
+| [WeJH-Go](https://github.com/zjutjh/WeJH-Go) | 微精弘后端服务 | [10](https://github.com/zjutjh/WeJH-Go/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [QA-System](https://github.com/zjutjh/QA-System) | 问卷系统后端 | [8](https://github.com/zjutjh/QA-System/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [funnel](https://github.com/zjutjh/funnel) | 信息聚合接口服务 | [2](https://github.com/zjutjh/funnel/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [User-Center](https://github.com/zjutjh/User-Center) | 精弘用户中心 | [2](https://github.com/zjutjh/User-Center/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [mygo](https://github.com/zjutjh/mygo) | Go 框架组件包 | [1](https://github.com/zjutjh/mygo/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [forum-server](https://github.com/zjutjh/forum-server) | 精弘论坛后端 | [1](https://github.com/zjutjh/forum-server/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [4UOnline-Go](https://github.com/zjutjh/4UOnline-Go) | 校学生会权益服务系统 | [1](https://github.com/zjutjh/4UOnline-Go/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+| [Walk-Server](https://github.com/zjutjh/Walk-Server) | 精弘毅行报名系统后端 | [1](https://github.com/zjutjh/Walk-Server/pulls?q=is%3Apr+is%3Amerged+author%3APenryn) |
+
+<sub>PR 数统计截至 2026-12</sub>
+
+### GitHub 数据
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Penryn&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Penryn&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub 统计" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Penryn&layout=compact&hide=ejs&hide_border=true&theme=github_dark" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Penryn&layout=compact&hide=ejs&hide_border=true" alt="常用语言" />
+</picture>
+
+### 个人项目
+
+- [go-agent](https://github.com/Penryn/go-agent)：长期参与 QQ 群聊的虚拟群友
+- [qq-quote-generator](https://github.com/Penryn/qq-quote-generator)：[zhullyb/qq-quote-generator](https://github.com/zhullyb/qq-quote-generator) 的 Go 重写版
+- [eino-llm](https://github.com/Penryn/eino-llm)：技术面试智能答疑
+- [OrgContrib](https://github.com/Penryn/OrgContrib)：GitHub 组织贡献看板与年度报告
+- [feishu-bot](https://github.com/Penryn/feishu-bot)：把 GitHub 仓库事件推送到飞书群
 
 ### 技术栈
 
