@@ -44,11 +44,11 @@
 ### 最近文章
 
 <!-- BLOG-POST-LIST:START -->
+- [给 Hexo 接入 PJAX 后，我重新理解了页面生命周期](https://blog.phlin.cn/2026/12/24/hexo-pjax-lifecycle/)
+- [Go 并发实战：当 Singleflight 遇上 Context 取消](https://blog.phlin.cn/2026/11/27/go-singleflight-context/)
 - [AI Agent 研发工作流的设计与实现](https://blog.phlin.cn/2026/08/09/ai-agent-workflow/)
 - [sealos后端面经](https://blog.phlin.cn/2026/07/21/sealos-interview-1/)
 - [Go 1.14 到 Go 1.26：版本特性归纳与学习笔记](https://blog.phlin.cn/2026/02/12/go-versions-260212/)
-- [秒杀系统怎么防超卖：从一把锁到 Redis 和 MQ](https://blog.phlin.cn/2026/01/20/seckill-oversell-prevention/)
-- [谐云后端面经](https://blog.phlin.cn/2025/12/10/xieyun-interview-1/)
 <!-- BLOG-POST-LIST:END -->
 
 👉 [更多文章](https://blog.phlin.cn)
